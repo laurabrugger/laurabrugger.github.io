@@ -1,13 +1,14 @@
 ---
 title: 'Mushrooms and Human Nutrition: Is It Time for a New Food Group?'
 authors:
-- Lora Iannotti
-- Gifty Aboagye-Mensah
-- Laura Brugger
-- Rachel Zimmerman
-date: '2026-01-01'
+- Iannotti, L.; Aboagye-Mensah, G.; Brugger, L.; Zimmerman, R.
+date: '2026-11-13'
 publishDate: '2026-12-02T14:53:00.028802Z'
 publication_types:
 - article-journal
 publication: '*Nutrition Reviews*'
+abstract: |
+  In this narrative review, evidence is analyzed to help determine whether mushrooms should be recommended as a separate food group, based on 3 lines of inquiry: biochemistry, epidemiology, and sustainability. Mushrooms are classified taxonomically in the kingdom Fungi, distinct from Plantae or Animalia where most other foods are found. Yet around the world, food-based dietary guidelines group mushrooms with vegetables. We reviewed evidence from multiple databases and applied varying keyword strings for each area of inquiry, including (1) biochemistry, (2) epidemiology, and (3) sustainability.
+url_pdf:
+  https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6991538
 ---
